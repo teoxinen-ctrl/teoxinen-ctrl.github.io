@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — TXE Notes</title>
+    <meta name="description" content="About this blog and its author." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="assets/js/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-brand" href="index.html">
+          <span class="site-brand__dot" aria-hidden="true"></span>
+          <span data-site-title>TXE Notes</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Articles</a>
+          <a class="nav-link is-active" href="about.html">About</a>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="hero">
+          <div class="hero__eyebrow">About</div>
+          <h1 class="hero__title">Hello, I'm <span data-site-author>TXE-1212</span>.</h1>
+          <p class="hero__subtitle">
+            Welcome to my corner of the web—a minimalist journal for technical notes, experiments, and essays worth sharing.
+          </p>
+        </section>
+
+        <div class="prose">
+          <p>
+            I built this space to keep writing simple, fast, and enduring. Everything here is published directly from
+            <a href="https://github.com/teoxinen-ctrl/teoxinen-ctrl.github.io" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+            using plain HTML, CSS, and vanilla JavaScript.
+          </p>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <h2 class="info-card__title">What You'll Find Here</h2>
+              <p class="info-card__text">
+                Deep dives, practical guides, reading reflections, and lessons learned while building software.
+              </p>
+            </div>
+            <div class="info-card">
+              <h2 class="info-card__title">Colophon</h2>
+              <p class="info-card__text">
+                Zero-dependency static architecture with Markdown rendering, instant search, tag filtering, and persisted light/dark mode.
+              </p>
+            </div>
+          </div>
+
+          <h2>Get in Touch</h2>
+          <p>
+            You can browse my code on
+            <a href="https://github.com/teoxinen-ctrl" data-github-link target="_blank" rel="noopener noreferrer">GitHub</a>
+            or reach out directly via
+            <a href="mailto:teoxinen@1utar.my" data-email-link>email</a>.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>&copy; <span data-current-year>2026</span> <span data-site-author>TXE-1212</span></span>
+        <div class="site-footer__links">
+          <a href="https://github.com/teoxinen-ctrl" data-github-link target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:teoxinen@1utar.my" data-email-link>Email</a>
+          <a href="index.html">Articles</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/posts.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

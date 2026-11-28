@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TXE Notes — Blog &amp; Articles</title>
+    <meta
+      name="description"
+      content="Writing about software, thoughtful interfaces, and ideas worth keeping."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="assets/js/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-brand" href="index.html">
+          <span class="site-brand__dot" aria-hidden="true"></span>
+          <span data-site-title>TXE Notes</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="index.html">Articles</a>
+          <a class="nav-link" href="about.html">About</a>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="hero">
+          <div class="hero__eyebrow">Blog &amp; Field Notes</div>
+          <h1 class="hero__title">Thoughts, notes &amp; long-form writing.</h1>
+          <p class="hero__subtitle" id="hero-subtitle">
+            Writing about software, thoughtful interfaces, and ideas worth keeping.
+          </p>
+        </section>
+
+        <section class="controls" aria-label="Filter articles">
+          <div class="search-box">
+            <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-box__input"
+              placeholder="Search articles by title, topic, or keyword..."
+              aria-label="Search articles"
+            />
+            <span class="search-box__kbd" aria-hidden="true">/</span>
+          </div>
+
+          <div class="tag-bar" id="tag-bar" role="group" aria-label="Filter by tag"></div>
+        </section>
+
+        <div class="section-meta">
+          <span>Latest Writing</span>
+          <span id="results-count">Loading...</span>
+        </div>
+
+        <section class="post-list" id="post-list" aria-live="polite"></section>
+
+        <noscript>
+          <p>Please enable JavaScript to browse and filter articles on this site.</p>
+        </noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>&copy; <span data-current-year>2026</span> <span data-site-author>TXE-1212</span></span>
+        <div class="site-footer__links">
+          <a href="https://github.com/teoxinen-ctrl" data-github-link target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:teoxinen@1utar.my" data-email-link>Email</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/posts.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
